@@ -1,4 +1,5 @@
 require("dotenv").config();
+require("./src/workers/email.worker");
 const sequelize = require("./src/config/db");
 const app = require("./src/app");
 
